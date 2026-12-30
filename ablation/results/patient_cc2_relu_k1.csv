@@ -1,0 +1,16 @@
+seed,fold,act_func,n_layers,hidden_dim,batch_size,loss_type,n_clients,c_index
+6,0,relu,2,138,full,cox-cc,1,0.703290
+6,1,relu,2,138,full,cox-cc,1,0.732987
+6,2,relu,2,138,full,cox-cc,1,0.695719
+6,3,relu,2,138,full,cox-cc,1,0.676371
+6,4,relu,2,138,full,cox-cc,1,0.682347
+35,0,relu,2,138,full,cox-cc,1,0.628780
+35,1,relu,2,138,full,cox-cc,1,0.644444
+35,2,relu,2,138,full,cox-cc,1,0.631845
+35,3,relu,2,138,full,cox-cc,1,0.698102
+35,4,relu,2,138,full,cox-cc,1,0.804143
+81,0,relu,2,138,full,cox-cc,1,0.715854
+81,1,relu,2,138,full,cox-cc,1,0.695292
+81,2,relu,2,138,full,cox-cc,1,0.719906
+81,3,relu,2,138,full,cox-cc,1,0.695229
+81,4,relu,2,138,full,cox-cc,1,0.659661

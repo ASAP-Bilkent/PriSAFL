@@ -1,0 +1,16 @@
+seed,fold,act_func,n_layers,hidden_dim,batch_size,loss_type,n_clients,c_index
+6,0,3-3,4,138,full,coxph,1,0.705785
+6,1,3-3,4,138,full,coxph,1,0.623954
+6,2,3-3,4,138,full,coxph,1,0.671918
+6,3,3-3,4,138,full,coxph,1,0.735043
+6,4,3-3,4,138,full,coxph,1,0.653177
+35,0,3-3,4,138,full,coxph,1,0.000725
+35,1,3-3,4,138,full,coxph,1,0.000873
+35,2,3-3,4,138,full,coxph,1,0.641091
+35,3,3-3,4,138,full,coxph,1,0.571482
+35,4,3-3,4,138,full,coxph,1,0.000875
+81,0,3-3,4,138,full,coxph,1,0.684273
+81,1,3-3,4,138,full,coxph,1,0.000000
+81,2,3-3,4,138,full,coxph,1,0.001144
+81,3,3-3,4,138,full,coxph,1,0.000805
+81,4,3-3,4,138,full,coxph,1,0.000000
